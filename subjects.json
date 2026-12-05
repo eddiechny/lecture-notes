@@ -1,0 +1,50 @@
+[
+  {
+    "name": "첨단건설IT",
+    "folder": "C:\\Users\\you\\Lectures\\첨단건설IT",
+    "notion_page_id": "00000000000000000000000000000001",
+    "language": "auto",
+    "context": "주로 영어로 진행되는 강의이다.",
+    "fixes": "'beam'이 건설 정보 모델을 뜻하는 문맥이면 BIM"
+  },
+  {
+    "name": "공학확률",
+    "folder": "C:\\Users\\you\\Lectures\\공학확률",
+    "notion_page_id": "00000000000000000000000000000002",
+    "language": "auto",
+    "context": "교재는 Ang & Tang 'Probability Concepts in Engineering'이다.",
+    "fixes": ""
+  },
+  {
+    "name": "구조역학",
+    "folder": "C:\\Users\\you\\Lectures\\구조역학",
+    "notion_page_id": "00000000000000000000000000000003",
+    "language": "auto",
+    "context": "교재는 『구조해석』 6판이다.",
+    "fixes": "'모래의 정리/머리의 정리' → 모어(Mohr)의 정리, '공율' → 곡률, '이 아이' → EI, '면접법' → 면적법, '공액법법' → 공액보법, '인지' → 힌지(문맥이 맞을 때)"
+  },
+  {
+    "name": "건설관리",
+    "folder": "C:\\Users\\you\\Lectures\\건설관리",
+    "notion_page_id": "00000000000000000000000000000004",
+    "language": "auto",
+    "context": "",
+    "fixes": ""
+  },
+  {
+    "name": "건축공학설계1",
+    "folder": "C:\\Users\\you\\Lectures\\건축공학설계1",
+    "notion_page_id": "00000000000000000000000000000005",
+    "language": "auto",
+    "context": "",
+    "fixes": ""
+  },
+  {
+    "name": "친환경건축계획실무",
+    "folder": "C:\\Users\\you\\Lectures\\친환경건축계획실무",
+    "notion_page_id": "00000000000000000000000000000006",
+    "language": "auto",
+    "context": "",
+    "fixes": ""
+  }
+]
